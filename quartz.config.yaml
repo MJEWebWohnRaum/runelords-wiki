@@ -1,0 +1,5 @@
+extends: default
+configuration:
+  pageTitle: "Rise of the Runelords"
+  locale: de-DE
+  baseUrl: mjewebwohnraum.github.io/runelords-wiki
