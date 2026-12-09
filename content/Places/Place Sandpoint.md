@@ -16,10 +16,10 @@ Sandpoint ist ein aufstrebender Ort an der Küste, erreichbar per Schiff. Politi
 
 | Ort | Anmerkung |
 | :--- | :--- |
-| [[Place Rostiger Drache|Rostiger Drache]] | Gasthaus, Quartier der Gruppe |
+| [[Place Rostiger Drache\|Rostiger Drache]] | Gasthaus, Quartier der Gruppe |
 | Weißer Hirsch (The White Deer) | großes neues Gasthaus, Wirt Garridan Viskalai |
-| [[Place Kathedrale von Sandpoint|Kathedrale von Sandpoint]] | Neubau nach einem Brand, Weihe zum Fest |
-| [[Place Turandarok-Akademie|Turandarok-Akademie]] | Schule und Waisenhaus, Leitung [[NPC Ilsoari Gandethus|Ilsoari Gandethus]] |
+| [[Place Kathedrale von Sandpoint\|Kathedrale von Sandpoint]] | Neubau nach einem Brand, Weihe zum Fest |
+| [[Place Turandarok-Akademie\|Turandarok-Akademie]] | Schule und Waisenhaus, Leitung [[NPC Ilsoari Gandethus\|Ilsoari Gandethus]] |
 | Sandpoint Glassworks | Familie Kaijitsu, Techniken aus Minkai; Besichtigung nur angemeldet, Verkaufsräume offen |
 | The Curious Goblin | Buchladen von Chask Haladan, teuer, aber erstaunlich vollständig |
 | Juwelier | Maver Kesk; lokale Edelsteine, Stücke als Preise beim Fest |

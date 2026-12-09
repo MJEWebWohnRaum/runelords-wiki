@@ -17,12 +17,12 @@ Unsere Geschichte beginnt in **Sandpoint**, einer kleinen Küstenstadt in Varisi
 
 | Figur | gespielt von | Kurz gesagt |
 | :--- | :--- | :--- |
-| [[PC Adept Lazaren Benkelen|Adept Lazaren Benkelen]] | Marcel | Aschgrauer Wizard aus Riddleport; Adept ist sein Titel, Lazaren sein Vorname. |
-| [[PC Citral|Citral]] | Robert | Grabliedersängerin, Instrumentenbauerin und Kartenzeichnerin. |
-| [[PC Cordaina Adorac|Cordaina Adorac]] | Jasmin | 16-jährige Paladin-Aspirantin aus einer Juweliersfamilie in Riddleport, unterwegs nach Sandpoint. |
-| [[PC Drakthar the Rejected|Drakthar the Rejected]] | Toby | Wikinger-Held auf der Suche nach Walhalla. |
-| [[PC Durgan Runenhammer|Durgan Runenhammer]] | Daniel | Zwergenschmied mit dem mechanischen Widder Fussel. |
-| [[PC Quendolin Faelith|Quendolin „Quen“ Faelith]] | Ole | Gutmütiger Gnom mit kindlicher Faszination für die magische Welt. |
+| [[PC Adept Lazaren Benkelen\|Adept Lazaren Benkelen]] |Marcel | Aschgrauer Wizard aus Riddleport; Adept ist sein Titel, Lazaren sein Vorname. |
+| [[PC Citral\|Citral]] |Robert | Grabliedersängerin, Instrumentenbauerin und Kartenzeichnerin. |
+| [[PC Cordaina Adorac\|Cordaina Adorac]] |Jasmin | 16-jährige Paladin-Aspirantin aus einer Juweliersfamilie in Riddleport, unterwegs nach Sandpoint. |
+| [[PC Drakthar the Rejected\|Drakthar the Rejected]] |Toby | Wikinger-Held auf der Suche nach Walhalla. |
+| [[PC Durgan Runenhammer\|Durgan Runenhammer]] |Daniel | Zwergenschmied mit dem mechanischen Widder Fussel. |
+| [[PC Quendolin Faelith\|Quendolin „Quen“ Faelith]] |Ole | Gutmütiger Gnom mit kindlicher Faszination für die magische Welt. |
 
 ## Alle Spielberichte
 

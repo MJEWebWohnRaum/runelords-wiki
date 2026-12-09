@@ -97,10 +97,17 @@ function transformBody(n) {
   b = b.replace(/`([^`\n]+)`/g, "$1");
 
   // Links ohne Anzeigetext bekommen den lesbaren Namen ("PC Citral" -> "Citral").
-  b = b.replace(/\[\[([^\]|#]+)(#[^\]|]*)?\]\]/g, (all, target, anchor = "") => {
-    const t = byName.get(target.trim());
-    return t ? `[[${target}${anchor}|${t.title}]]` : all;
-  });
+  // In Tabellenzeilen muss der Trenner als \| stehen, sonst zerfällt die Zelle.
+  b = b
+    .split("\n")
+    .map((line) => {
+      const sep = line.trimStart().startsWith("|") ? "\\|" : "|";
+      return line.replace(/\[\[([^\]|#\\]+)(#[^\]|\\]*)?\]\]/g, (all, target, anchor = "") => {
+        const t = byName.get(target.trim());
+        return t ? `[[${target}${anchor}${sep}${t.title}]]` : all;
+      });
+    })
+    .join("\n");
 
   return b.replace(/\n{3,}/g, "\n\n").trim() + "\n";
 }
@@ -132,7 +139,7 @@ function indexPage() {
   out.push(`> [!tip] So findest du dich zurecht\n> Klicke auf einen der Namen unten, um mehr zu lesen. Links im Text führen dich weiter zu Personen und Orten. Oben links gibt es eine Suche.\n`);
   if (latest) out.push(`## Zuletzt gespielt\n\n${link(latest)}${latest.subtitle ? ` — ${latest.subtitle}` : ""}\n`);
   out.push(`## Die Gruppe\n\n| Figur | gespielt von | Kurz gesagt |\n| :--- | :--- | :--- |`);
-  for (const n of inFolder("PCs")) out.push(`| ${link(n)} | ${playerOf(n)} | ${n.summary ?? ""} |`);
+  for (const n of inFolder("PCs")) out.push(`| ${link(n).replace("|", "\\|")} |${playerOf(n)} | ${n.summary ?? ""} |`);
   out.push("");
   out.push(`## Alle Spielberichte\n`);
   for (const n of sessions) out.push(`- ${link(n)}${n.subtitle ? ` — ${n.subtitle}` : ""}`);
