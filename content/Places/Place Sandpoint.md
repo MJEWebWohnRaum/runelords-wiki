@@ -1,17 +1,12 @@
 ---
-type: place
-status: active
-created: 2026-12-01
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, sandpoint, varisia]
-summary: "Aufstrebende Küstenstadt in Varisia, Ausgangspunkt der Kampagne."
+title: "Sandpoint"
+description: "Aufstrebende Küstenstadt in Varisia, Ausgangspunkt der Kampagne."
+tags: [sandpoint, varisia]
 ---
-
-# Sandpoint
 
 **Typ:** Küstenstadt
 **Region:** Küste von Varisia (Golarion)
-**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint]]
+**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
 
 ## Was die Gruppe weiß
 
@@ -21,10 +16,10 @@ Sandpoint ist ein aufstrebender Ort an der Küste, erreichbar per Schiff. Politi
 
 | Ort | Anmerkung |
 | :--- | :--- |
-| [[Place Rostiger Drache]] | Gasthaus, Quartier der Gruppe |
+| [[Place Rostiger Drache|Rostiger Drache]] | Gasthaus, Quartier der Gruppe |
 | Weißer Hirsch (The White Deer) | großes neues Gasthaus, Wirt Garridan Viskalai |
-| [[Place Kathedrale von Sandpoint]] | Neubau nach einem Brand, Weihe zum Fest |
-| [[Place Turandarok-Akademie]] | Schule und Waisenhaus, Leitung [[NPC Ilsoari Gandethus]] |
+| [[Place Kathedrale von Sandpoint|Kathedrale von Sandpoint]] | Neubau nach einem Brand, Weihe zum Fest |
+| [[Place Turandarok-Akademie|Turandarok-Akademie]] | Schule und Waisenhaus, Leitung [[NPC Ilsoari Gandethus|Ilsoari Gandethus]] |
 | Sandpoint Glassworks | Familie Kaijitsu, Techniken aus Minkai; Besichtigung nur angemeldet, Verkaufsräume offen |
 | The Curious Goblin | Buchladen von Chask Haladan, teuer, aber erstaunlich vollständig |
 | Juwelier | Maver Kesk; lokale Edelsteine, Stücke als Preise beim Fest |

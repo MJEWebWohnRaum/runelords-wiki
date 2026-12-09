@@ -1,25 +1,19 @@
 ---
-type: npc
-status: active
-created: 2026-12-01
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, sandpoint, desna, clergy]
-disposition: ambiguous
-aliases: [Zantus, Father Zantus, Abstalar Zantus]
-summary: "Priester der Desna, verantwortlich für die Weihe der neuen Kathedrale von Sandpoint."
+title: "Vater Zantus"
+description: "Priester der Desna, verantwortlich für die Weihe der neuen Kathedrale von Sandpoint."
+aliases: ["Zantus", "Father Zantus", "Abstalar Zantus"]
+tags: [sandpoint, desna, clergy]
 ---
-
-# Vater Zantus
 
 **Voller Name:** Abstalar Zantus
 
 **Rolle:** Priester, leitet die Vorbereitungen für die Weihe der Kathedrale
-**Ort:** [[Place Kathedrale von Sandpoint]], [[Place Sandpoint]]
-**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint]] (erwähnt, nicht getroffen)
+**Ort:** [[Place Kathedrale von Sandpoint|Kathedrale von Sandpoint]], [[Place Sandpoint|Sandpoint]]
+**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]] (erwähnt, nicht getroffen)
 
 ## In der Kampagne
 
-Zantus hat die Hauptverantwortung für die Vorbereitungen in der neu gebauten Kathedrale, die am Tag des Schwalbenschwanzfests geweiht werden soll. Die Gruppe hat ihn bisher nur namentlich gehört. `disposition` steht deshalb vorerst auf `ambiguous`.
+Zantus hat die Hauptverantwortung für die Vorbereitungen in der neu gebauten Kathedrale, die am Tag des Schwalbenschwanzfests geweiht werden soll. Die Gruppe hat ihn bisher nur namentlich gehört.
 
 ## Öffentlich bekannt
 

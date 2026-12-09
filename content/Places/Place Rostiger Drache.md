@@ -1,19 +1,14 @@
 ---
-type: place
-status: active
-created: 2026-12-01
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, sandpoint, tavern]
-aliases: [Rusty Dragon]
-summary: "Gasthaus in Sandpoint unter Ameiko Kaijitsu, Quartier der Gruppe."
+title: "Rostiger Drache"
+description: "Gasthaus in Sandpoint unter Ameiko Kaijitsu, Quartier der Gruppe."
+aliases: ["Rusty Dragon"]
+tags: [sandpoint, tavern]
 ---
 
-# Rostiger Drache
-
 **Typ:** Gasthaus
-**Übergeordneter Ort:** [[Place Sandpoint]]
-**Betrieb:** [[NPC Ameiko Kaijitsu]]
-**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint]]
+**Übergeordneter Ort:** [[Place Sandpoint|Sandpoint]]
+**Betrieb:** [[NPC Ameiko Kaijitsu|Ameiko Kaijitsu]]
+**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
 
 ## In der Kampagne
 

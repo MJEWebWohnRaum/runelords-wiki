@@ -1,13 +1,8 @@
 ---
-title: "Session 01 – Ankunft in Sandpoint: Ein Rundgang am Vorabend des Schwalbenschwanzfests"
-session: 1
-date: 2026-11-26
-ingame_date: "22. Rova 4702 AR"
-campaign: Rise of the Runelords
-tags: [rpg, runelords, session-summary]
+title: "Session 01 – Ankunft in Sandpoint"
 ---
 
-# Session 01 – Ankunft in Sandpoint: Ein Rundgang am Vorabend des Schwalbenschwanzfests
+*Ein Rundgang am Vorabend des Schwalbenschwanzfests*
 
 *Datum: 26.11.2026 (Golarion: 22. Rova 4702 AR)*
 
@@ -20,7 +15,7 @@ Zu Beginn stellten sich die Figuren einander vor:
 - [[PC Citral|Citral]] ist eine 38-jährige Grabliedersängerin. Sie baut Musikinstrumente und zeichnet Karten, die sie teils verkauft, teils verschenkt. Das Kartenzeichnen hängt mit ihrem Drang zusammen, hinaus in die Welt zu ziehen.
 - [[PC Durgan Runenhammer|Durgan Runenhammer]] ist Zwergenschmied, seit über 180 Jahren im Beruf. Er reist mit **Fussel**, einem mechanischen Widder von mittlerer Größe, auf dem er reiten kann. Die Gruppe schätzte Fussels Gewicht auf etwa 500 kg, ungefähr so viel wie ein Pferd. Fussel handelt nicht eigenständig, sondern braucht für alles Anweisungen, auch fürs Wachehalten.
 - [[PC Adept Lazaren Benkelen|Adept Lazaren Benkelen]] ist ein aschgrauer Wizard. „Adept“ ist sein Titel, Lazaren sein Vorname.
-- [[PC Cordaina Aborac|Cordaina Adorac]] ist eine 16-jährige Paladin-Aspirantin, stark im Nahkampf und begeistert vom Schmuckbasteln. Lazaren kennt sie seit Kindertagen und nennt sie „Dey“.
+- [[PC Cordaina Adorac|Cordaina Adorac]] ist eine 16-jährige Paladin-Aspirantin, stark im Nahkampf und begeistert vom Schmuckbasteln. Lazaren kennt sie seit Kindertagen und nennt sie „Dey“.
 - [[PC Quendolin Faelith|Quendolin „Quen“ Faelith]] ist ein gutmütiger Gnom, der die Welt und besonders alles Magische mit kindlicher Faszination erlebt.
 - [[PC Drakthar the Rejected|Drakthar the Rejected]] erzählte ausführlich seine Geschichte als Wikinger-Held auf der Suche nach Walhalla, von seiner Begegnung mit einem Naturgeist und von seinem Vorhaben, Feinde zu finden.
 

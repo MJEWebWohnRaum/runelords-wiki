@@ -1,15 +1,10 @@
 ---
-type: note
-status: active
-created: 2026-12-05
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, varisia, geschichte]
-summary: "Kurzüberblick zur Geschichte Varisias von der thassilonischen Herrschaft bis zu den heutigen Stadtstaaten — aus dem Spieler-Primer."
+title: "Geschichte Varisia"
+description: "Kurzüberblick zur Geschichte Varisias von der thassilonischen Herrschaft bis zu den heutigen Stadtstaaten — aus dem Spieler-Primer."
+tags: [varisia, geschichte]
 ---
 
-# Geschichte Varisia
-
-Allgemeines Setting-Wissen aus dem Spieler-Primer (`Primer RotL.xlsx`), nicht spielerisch erspielt.
+Allgemeines Setting-Wissen aus dem Spieler-Primer, nicht spielerisch erspielt.
 
 ## Herrschaft Thassilons
 

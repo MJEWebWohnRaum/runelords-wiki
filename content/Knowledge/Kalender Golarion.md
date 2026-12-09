@@ -1,15 +1,10 @@
 ---
-type: note
-status: active
-created: 2026-12-05
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, kalender]
-summary: "Golarions Monatsnamen samt gregorianischer Entsprechung, Jahreszeit und Kampagnenstart — aus dem Spieler-Primer."
+title: "Kalender Golarion"
+description: "Golarions Monatsnamen samt gregorianischer Entsprechung, Jahreszeit und Kampagnenstart — aus dem Spieler-Primer."
+tags: [kalender]
 ---
 
-# Kalender Golarion
-
-Allgemeines Setting-Wissen aus dem Spieler-Primer (`Primer RotL.xlsx`), nicht spielerisch erspielt.
+Allgemeines Setting-Wissen aus dem Spieler-Primer, nicht spielerisch erspielt.
 
 ## Monate
 

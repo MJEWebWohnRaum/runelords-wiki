@@ -1,7 +1,20 @@
 # Rise of the Runelords — Wiki
 
-Öffentliche Mitspieler-Notizen zu unserer Pathfinder-Kampagne *Rise of the Runelords* (Golarion/Varisia). Enthält Sessions, NPCs, Orte, Spielercharaktere und allgemeines Setting-Wissen.
+## 👉 Zum Wiki: https://mjewebwohnraum.github.io/runelords-wiki/
 
-Enthält **keine** Spielleitungs-Geheimnisse — die liegen separat und nicht in diesem Repo.
+Hier im Repo liegen nur die Rohdateien. Lesen bitte über den Link oben — nur dort funktionieren die Verlinkungen.
 
-Gebaut mit [Quartz](https://quartz.jzhao.xyz/) über die [Quartz GitHub Action](https://github.com/quartz-community/action), automatisch veröffentlicht via GitHub Pages bei jedem Push auf `main`.
+---
+
+### Für Marcel: Aktualisieren
+
+Quelle der Wahrheit ist der Obsidian-Vault (`2-areas/rpg/runelords/`). `content/` wird **nicht von Hand bearbeitet**, sondern komplett neu erzeugt:
+
+```
+node scripts/publish.mjs
+git add -A && git commit -m "Wiki aktualisiert" && git push
+```
+
+Das Skript übernimmt nur `Sessions/`, `PCs/`, `NPCs/`, `Places/` und `Knowledge/` — niemals `Spoilers/`. Es baut die Startseite neu, setzt lesbare Seitentitel und Linktexte und entfernt interne Arbeitshinweise. Findet es Begriffe wie „Spielleiterbuch“ oder „Spoilers/“, bricht es ab, ohne etwas zu schreiben.
+
+Nach dem Push baut die GitHub Action die Seite in etwa einer Minute neu (Quartz → GitHub Pages).

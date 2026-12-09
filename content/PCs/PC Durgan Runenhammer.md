@@ -1,16 +1,10 @@
 ---
-type: pc
-status: active
-created: 2026-12-01
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, pc]
-summary: "Zwergenschmied mit dem mechanischen Widder Fussel."
+title: "Durgan Runenhammer"
+description: "Zwergenschmied mit dem mechanischen Widder Fussel."
 ---
 
-# Durgan Runenhammer
-
 **Spieler:** Daniel
-**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint]]
+**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
 
 ## Beschreibung
 
@@ -20,4 +14,4 @@ Zwerg, seit über 180 Jahren Schmied. Stellt Gegenstände nach Plänen her, daru
 
 ---
 
-*Stand: Session 01 (26.11.2026). Werte und Klasse noch nicht aus dem Charakterbogen übernommen.*
+*Stand: Session 01 (26.11.2026).*

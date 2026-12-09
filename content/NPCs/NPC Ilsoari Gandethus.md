@@ -1,19 +1,13 @@
 ---
-type: npc
-status: active
-created: 2026-12-01
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, sandpoint, academy]
-disposition: friendly
-aliases: [Ilsoari, Gandethus]
-summary: "Abenteurer im Ruhestand, Leiter der Turandarok-Akademie, zeigt gern seine Trophäensammlung im Keller."
+title: "Ilsoari Gandethus"
+description: "Abenteurer im Ruhestand, Leiter der Turandarok-Akademie, zeigt gern seine Trophäensammlung im Keller."
+aliases: ["Ilsoari", "Gandethus"]
+tags: [sandpoint, academy]
 ---
 
-# Ilsoari Gandethus
-
-**Rolle:** Leiter der [[Place Turandarok-Akademie]]
-**Ort:** [[Place Sandpoint]]
-**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint]]
+**Rolle:** Leiter der [[Place Turandarok-Akademie|Turandarok-Akademie]]
+**Ort:** [[Place Sandpoint|Sandpoint]]
+**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
 
 ## In der Kampagne
 

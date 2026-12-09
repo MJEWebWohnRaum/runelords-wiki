@@ -3,3 +3,10 @@ configuration:
   pageTitle: "Rise of the Runelords"
   locale: de-DE
   baseUrl: mjewebwohnraum.github.io/runelords-wiki
+plugins:
+  # Kein "Properties"-Kasten mit Tags/Aliases über jeder Seite
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  # Keine Quartz-/Discord-Links in der Fußzeile
+  - source: "@quartz-community/footer"
+    enabled: false

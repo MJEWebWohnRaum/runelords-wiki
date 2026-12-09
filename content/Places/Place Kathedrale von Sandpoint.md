@@ -1,19 +1,14 @@
 ---
-type: place
-status: active
-created: 2026-12-01
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, sandpoint, temple, desna]
-aliases: [Sandpoint Cathedral]
-summary: "Nach einem Brand neu gebaute Kathedrale mit Kapellen für sechs Götter, Weihe zum Schwalbenschwanzfest."
+title: "Kathedrale von Sandpoint"
+description: "Nach einem Brand neu gebaute Kathedrale mit Kapellen für sechs Götter, Weihe zum Schwalbenschwanzfest."
+aliases: ["Sandpoint Cathedral"]
+tags: [sandpoint, temple, desna]
 ---
 
-# Kathedrale von Sandpoint
-
 **Typ:** Kathedrale, mehreren Göttern geweiht
-**Übergeordneter Ort:** [[Place Sandpoint]]
+**Übergeordneter Ort:** [[Place Sandpoint|Sandpoint]]
 **Hohepriester:** [[NPC Vater Zantus|Abstalar Zantus]]
-**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint]]
+**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
 
 ## In der Kampagne
 

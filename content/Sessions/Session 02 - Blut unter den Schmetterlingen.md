@@ -1,17 +1,12 @@
 ---
-title: "Session 02 – Blut unter den Schmetterlingen: Goblins überfallen das Schwalbenschwanzfest in Sandpoint"
-session: 2
-date: 2026-12-03
-ingame_date: "23. Rova 4702 AR"
-campaign: Rise of the Runelords
-tags: [rpg, runelords, session-summary]
+title: "Session 02 – Blut unter den Schmetterlingen"
 ---
 
-# Session 02 – Blut unter den Schmetterlingen: Goblins überfallen das Schwalbenschwanzfest in Sandpoint
+*Goblins überfallen das Schwalbenschwanzfest in Sandpoint*
 
 *Datum: 03.12.2026 (Golarion: 23. Rova 4702 AR)*
 
-Nach dem Vorabend aus [[Session 01 - Ankunft in Sandpoint]] brach für die Gruppe der Tag des Schwalbenschwanzfests an — genau das, worauf sie am Abend zuvor schon eingestimmt worden war.
+Nach dem Vorabend aus [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]] brach für die Gruppe der Tag des Schwalbenschwanzfests an — genau das, worauf sie am Abend zuvor schon eingestimmt worden war.
 
 ## Frühstück und Festbeginn
 
@@ -21,7 +16,7 @@ Die Gruppe startete mit einem Frühstücksbuffet im [[Place Rostiger Drache|Rost
 
 Auf dem Festplatz maß sich die Gruppe in zahlreichen Wettkämpfen und lernte sich dabei noch etwas besser kennen — mit allen Ecken und Kanten, die jeder so mitbringt.
 
-Beim Dosenwerfen gewann [[PC Citral|Citral]] eine verzierte Zwergenbrosche, [[PC Quendolin Faelith|Quen]] eine Halbgesichtsmaske. Bei „Hau den Lukas" erreichte Citral knapp Stufe 2 und übertraf sie im zweiten Versuch deutlicher, [[PC Cordaina Aborac|Cordaina]] kam von Stufe 1 auf Stufe 2, [[PC Durgan Runenhammer|Durgan]] krachte fast bis ganz oben. Beim Tauziehen gewann Durgan knapp gegen Cordaina — die, wie sich herausstellte, absichtlich nicht mit voller Kraft gezogen hatte —, während Quen gegen Citral verlor. Beim Dreibeinlauf unterlagen Citral und Cordaina zweimal einem Schwesternpaar. Beim Apfelfischen fingen Citral, Cordaina und Quen jeweils erfolgreich einen Apfel, beim Sackhüpfen setzte sich Cordaina vor Citral und Quen durch.
+Beim Dosenwerfen gewann [[PC Citral|Citral]] eine verzierte Zwergenbrosche, [[PC Quendolin Faelith|Quen]] eine Halbgesichtsmaske. Bei „Hau den Lukas" erreichte Citral knapp Stufe 2 und übertraf sie im zweiten Versuch deutlicher, [[PC Cordaina Adorac|Cordaina]] kam von Stufe 1 auf Stufe 2, [[PC Durgan Runenhammer|Durgan]] krachte fast bis ganz oben. Beim Tauziehen gewann Durgan knapp gegen Cordaina — die, wie sich herausstellte, absichtlich nicht mit voller Kraft gezogen hatte —, während Quen gegen Citral verlor. Beim Dreibeinlauf unterlagen Citral und Cordaina zweimal einem Schwesternpaar. Beim Apfelfischen fingen Citral, Cordaina und Quen jeweils erfolgreich einen Apfel, beim Sackhüpfen setzte sich Cordaina vor Citral und Quen durch.
 
 Höhepunkt der Spiele war das Wettessen in Blaubeerkuchen: Citral und Cordaina schieden nach je fünf Kuchen aus, Durgan kam mit 17 Kuchen auf Platz 3, Quen mit 19 auf Platz 2 — gewonnen hat der NPC **Johann Greifer** mit 20 Kuchen, der dafür ein Armband des örtlichen Juweliers erhielt.
 
@@ -41,7 +36,3 @@ Ein Schrei abseits des Versammlungsplatzes führte die Gruppe zu einem Adligen a
 
 - Wer der Adlige aus Magnimar ist und warum er angegriffen wurde, ist offen.
 - Herkunft und Ziel des Goblin-Bosses und seiner Truppe sind ungeklärt.
-
-## Vorgeschlagene neue Notizen
-
-- NPC Johann Greifer (Wettess-Sieger beim Schwalbenschwanzfest, gewann ein Armband des örtlichen Juweliers)

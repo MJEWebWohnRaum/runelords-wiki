@@ -1,15 +1,10 @@
 ---
-type: note
-status: active
-created: 2026-12-05
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, pantheon]
-summary: "Die 20 Kerngottheiten Golarions mit Titel, Gesinnung, Zuständigkeitsbereich und bevorzugter Waffe — aus dem Spieler-Primer."
+title: "Kerngottheiten Golarion"
+description: "Die 20 Kerngottheiten Golarions mit Titel, Gesinnung, Zuständigkeitsbereich und bevorzugter Waffe — aus dem Spieler-Primer."
+tags: [pantheon]
 ---
 
-# Kerngottheiten Golarion
-
-In der Kathedrale von Sandpoint vertreten. Referenz aus dem Spieler-Primer (`Primer RotL.xlsx`), nicht spielerisch erspielt — allgemeines Setting-Wissen.
+In der Kathedrale von Sandpoint vertreten. Referenz aus dem Spieler-Primer, nicht spielerisch erspielt — allgemeines Setting-Wissen.
 
 | Name | Title | Alignment | Areas of Concern | Favored Weapon |
 | :--- | :--- | :--- | :--- | :--- |

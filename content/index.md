@@ -1,44 +1,49 @@
 ---
-type: area
-status: active
-created: 2026-12-01
-tags: [pathfinder, runelords]
+title: "Rise of the Runelords"
 ---
 
-# Area Runelords
+Willkommen in unserem Kampagnen-Wiki! Hier sammeln wir, was unsere Gruppe in der Pathfinder-Kampagne *Rise of the Runelords* erlebt hat: Spielberichte, Personen, Orte und ein bisschen Hintergrundwissen über die Welt.
 
-Übergeordneter Bereich für die Pathfinder-Kampagne *Rise of the Runelords* in Golarion. Spielleiter ist Thomas, gespielt wird donnerstags. Die Kampagne beginnt in Sandpoint an der Küste von Varisia und soll sich vor allem im Südwesten der Region abspielen. Alle PCs, NPCs und Orte verweisen über `area:` hierher.
+Unsere Geschichte beginnt in **Sandpoint**, einer kleinen Küstenstadt in Varisia. Gespielt wird donnerstags, Spielleiter ist Thomas.
 
-## Sessions
+> [!tip] So findest du dich zurecht
+> Klicke auf einen der Namen unten, um mehr zu lesen. Links im Text führen dich weiter zu Personen und Orten. Oben links gibt es eine Suche.
 
-Liegen in `Sessions/`, zweistellig nummeriert, angelegt per `/newSession`. Bisher: [[Session 01 - Ankunft in Sandpoint]].
+## Zuletzt gespielt
 
-## Gruppe
+[[Session 02 - Blut unter den Schmetterlingen|Session 02 – Blut unter den Schmetterlingen]] — Goblins überfallen das Schwalbenschwanzfest in Sandpoint
 
-| Figur | Spieler | Kurz |
+## Die Gruppe
+
+| Figur | gespielt von | Kurz gesagt |
 | :--- | :--- | :--- |
-| [[PC Adept Lazaren Benkelen]] | Marcel | aschgrauer Wizard |
-| [[PC Citral]] | Robert | Grabliedersängerin und Kartenzeichnerin |
-| [[PC Cordaina Aborac]] | Jasmin | 16-jährige Paladin-Aspirantin |
-| [[PC Drakthar the Rejected]] | Toby | Wikinger-Held auf der Suche nach Walhalla |
-| [[PC Durgan Runenhammer]] | Daniel | Zwergenschmied mit dem mechanischen Widder Fussel |
-| [[PC Quendolin Faelith]] | Ole | gutmütiger Gnom |
+| [[PC Adept Lazaren Benkelen|Adept Lazaren Benkelen]] | Marcel | Aschgrauer Wizard aus Riddleport; Adept ist sein Titel, Lazaren sein Vorname. |
+| [[PC Citral|Citral]] | Robert | Grabliedersängerin, Instrumentenbauerin und Kartenzeichnerin. |
+| [[PC Cordaina Adorac|Cordaina Adorac]] | Jasmin | 16-jährige Paladin-Aspirantin aus einer Juweliersfamilie in Riddleport, unterwegs nach Sandpoint. |
+| [[PC Drakthar the Rejected|Drakthar the Rejected]] | Toby | Wikinger-Held auf der Suche nach Walhalla. |
+| [[PC Durgan Runenhammer|Durgan Runenhammer]] | Daniel | Zwergenschmied mit dem mechanischen Widder Fussel. |
+| [[PC Quendolin Faelith|Quendolin „Quen“ Faelith]] | Ole | Gutmütiger Gnom mit kindlicher Faszination für die magische Welt. |
 
-## NPCs
+## Alle Spielberichte
 
-- [[NPC Ameiko Kaijitsu]]
-- [[NPC Vater Zantus]]
-- [[NPC Ilsoari Gandethus]]
+- [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]] — Ein Rundgang am Vorabend des Schwalbenschwanzfests
+- [[Session 02 - Blut unter den Schmetterlingen|Session 02 – Blut unter den Schmetterlingen]] — Goblins überfallen das Schwalbenschwanzfest in Sandpoint
+
+## Personen
+
+- [[NPC Ameiko Kaijitsu|Ameiko Kaijitsu]] — Wirtin des Rostigen Drachen in Sandpoint, bei der die Gruppe zum Schwalbenschwanzfest wohnt.
+- [[NPC Ilsoari Gandethus|Ilsoari Gandethus]] — Abenteurer im Ruhestand, Leiter der Turandarok-Akademie, zeigt gern seine Trophäensammlung im Keller.
+- [[NPC Vater Zantus|Vater Zantus]] — Priester der Desna, verantwortlich für die Weihe der neuen Kathedrale von Sandpoint.
 
 ## Orte
 
-- [[Place Sandpoint]]
-    - [[Place Rostiger Drache]]
-    - [[Place Kathedrale von Sandpoint]]
-    - [[Place Turandarok-Akademie]]
+- [[Place Kathedrale von Sandpoint|Kathedrale von Sandpoint]] — Nach einem Brand neu gebaute Kathedrale mit Kapellen für sechs Götter, Weihe zum Schwalbenschwanzfest.
+- [[Place Rostiger Drache|Rostiger Drache]] — Gasthaus in Sandpoint unter Ameiko Kaijitsu, Quartier der Gruppe.
+- [[Place Sandpoint|Sandpoint]] — Aufstrebende Küstenstadt in Varisia, Ausgangspunkt der Kampagne.
+- [[Place Turandarok-Akademie|Turandarok-Akademie]] — Halb Schule, halb Waisenhaus in Sandpoint, mit Schwerpunkt auf Allgemeinbildung.
 
-## Hinweis zu Spoilern
+## Wissen über die Welt
 
-Marcel spielt in dieser Runde mit. In den Notizen steht deshalb nur, was in Sessions bekannt wurde, plus allgemeines Setting-Wissen, das jeder Einwohner Sandpoints hätte. Abenteuer-Geheimnisse gehören nicht hier hinein.
-
-Das Spielleiterbuch liegt in `Spoilers/`. Daraus werden nur öffentliche Ortsbeschreibungen übernommen, also Wissen, das Einheimische hätten. Plot, Geheimnisse und Werte bleiben draußen.
+- [[Geschichte Varisia|Geschichte Varisia]]
+- [[Kalender Golarion|Kalender Golarion]]
+- [[Kerngottheiten Golarion|Kerngottheiten Golarion]]

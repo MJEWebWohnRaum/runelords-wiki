@@ -1,19 +1,13 @@
 ---
-type: npc
-status: active
-created: 2026-12-01
-area: "[[Area Runelords]]"
-tags: [pathfinder, runelords, sandpoint, innkeeper]
-disposition: friendly
-aliases: [Ameiko]
-summary: "Wirtin des Rostigen Drachen in Sandpoint, bei der die Gruppe zum Schwalbenschwanzfest wohnt."
+title: "Ameiko Kaijitsu"
+description: "Wirtin des Rostigen Drachen in Sandpoint, bei der die Gruppe zum Schwalbenschwanzfest wohnt."
+aliases: ["Ameiko"]
+tags: [sandpoint, innkeeper]
 ---
 
-# Ameiko Kaijitsu
-
 **Rolle:** Wirtin des [[Place Rostiger Drache|Rostigen Drachen]]
-**Ort:** [[Place Sandpoint]]
-**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint]]
+**Ort:** [[Place Sandpoint|Sandpoint]]
+**Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
 
 ## In der Kampagne
 
