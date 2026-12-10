@@ -6,7 +6,7 @@ tags: [sandpoint, school]
 ---
 
 **Typ:** Schule und Waisenhaus
-**Leitung:** [[NPC Ilsoari Gandethus|Ilsoari Gandethus]]
+**Leitung:** [[NPC Magister Ilsoari Gandethus|Ilsoari Gandethus]]
 **Übergeordneter Ort:** [[Place Sandpoint|Sandpoint]]
 **Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
 
@@ -14,4 +14,4 @@ tags: [sandpoint, school]
 
 Erste Station von [[PC Citral|Citrals]] Stadtführung. Die Akademie ist halb klassische Schule, halb Waisenhaus und vermittelt eher Allgemeinbildung als magisches Studium. Gegenüber liegt ein Buchladen mit klassischer Literatur zu Antiquariatspreisen, der [[PC Cordaina Adorac|Cordaina]] interessiert.
 
-Schulleiter [[NPC Ilsoari Gandethus|Ilsoari Gandethus]] zeigte der Gruppe seine Sammlung exotischer Trophäen.
+Schulleiter [[NPC Magister Ilsoari Gandethus|Ilsoari Gandethus]] zeigte der Gruppe seine Sammlung exotischer Trophäen.
