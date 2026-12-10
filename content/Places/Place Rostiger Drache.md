@@ -23,9 +23,3 @@ Sandpoints ältestes Gasthaus, erkennbar an dem großen, stark verrosteten Eisen
 | Bier | aus der örtlichen Brauerei |
 
 Der Duft von Curry hängt ständig in der Luft. Wer mehrfach Wasser bestellt, bekommt es je nach Becher unterschiedlich nachgeschenkt.
-
-## Öffentlich bekannt
-
-- Eine der beliebtesten Gaststätten der Stadt, vor allem wegen des scharfen, exotischen Essens.
-- Die meisten Neuankömmlinge landen zuerst hier, deshalb trifft man im Drachen gut Leute von außerhalb.
-- Das wohl abenteurerfreundlichste Haus der Stadt: An der Bar hängt ein „Help Wanted“-Brett, und wer eine spannende Abenteuergeschichte erzählt, bekommt das Zimmer billiger.

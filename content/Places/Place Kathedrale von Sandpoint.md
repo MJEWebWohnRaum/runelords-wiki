@@ -28,9 +28,3 @@ Die Kathedrale ist keiner einzelnen Gottheit geweiht. Unter einem Dach vereint s
 | Shelyn | in der Session nicht genannt |
 
 Im Osten, mit Blick auf den Friedhof und die aufgehende Sonne, liegen die Schreine von Sarenrae und Desna.
-
-## Öffentlich bekannt
-
-- Den Kern bildet ein offener Innenhof mit **sieben stehenden Steinen** rund um einen runden Steinaltar. Varisianer haben dort jahrhundertelang Desna und andere Götter verehrt, lange bevor es eine Kapelle gab.
-- Die alte Kapelle leitete der beliebte Priester **Ezakien Tobyn**. Er kam bei dem Brand ums Leben, der die Kapelle zerstörte.
-- Direkt neben der Kathedrale liegt der **Sandpoint Boneyard**, der Friedhof über dem Turandarok-Fluss.

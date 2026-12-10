@@ -8,6 +8,7 @@ tags: [riddleport]
 **Spieler:** Jasmin
 **Herkunft:** Riddleport, Leeward District
 **Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
+![[Pasted image 20261209190218.png|500]]
 
 ## Beschreibung
 

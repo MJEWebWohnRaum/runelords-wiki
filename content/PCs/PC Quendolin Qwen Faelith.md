@@ -6,6 +6,7 @@ aliases: ["Quen"]
 
 **Spieler:** Ole
 **Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
+![[Pasted image 20261209190153.png|500]]
 
 ## Beschreibung
 

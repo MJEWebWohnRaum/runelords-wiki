@@ -5,6 +5,7 @@ description: "Zwergenschmied mit dem mechanischen Widder Fussel."
 
 **Spieler:** Daniel
 **Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
+![[Pasted image 20261209190241.png|500]]![[Pasted image 20261209190254.png|500]]
 
 ## Beschreibung
 

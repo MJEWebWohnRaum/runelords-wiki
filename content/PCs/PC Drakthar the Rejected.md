@@ -5,6 +5,7 @@ description: "Wikinger-Held auf der Suche nach Walhalla."
 
 **Spieler:** Toby
 **Erster Auftritt:** [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]
+![[Pasted image 20261209190551.png|500]]
 
 ## Beschreibung
 
