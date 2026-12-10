@@ -116,6 +116,10 @@ function transformBody(n) {
   // Interne Arbeitsabschnitte entfernen.
   b = b.replace(/^## Vorgeschlagene neue Notizen[\s\S]*?(?=^## |(?![\s\S]))/m, "");
 
+  // "Öffentlich bekannt" (Ortswissen aus dem Abenteuerbuch, nicht erspielt) bleibt im Vault.
+  // Ins Wiki kommt nur, was die Gruppe am Tisch selbst erfahren hat.
+  b = b.replace(/^## Öffentlich bekannt[\s\S]*?(?=^## |(?![\s\S]))/gm, "");
+
   // Hinweise auf Arbeitsdateien und Vault-Felder entfernen.
   b = b.replace(/\s*\(`[^`]*\.(xlsx|pdf|docx?)`\)/g, "");
   b = b.replace(/ ?[^.\n]*`disposition`[^.\n]*\./g, "");

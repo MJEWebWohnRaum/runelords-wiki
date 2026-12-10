@@ -15,6 +15,6 @@ node scripts/publish.mjs
 git add -A && git commit -m "Wiki aktualisiert" && git push
 ```
 
-Das Skript übernimmt nur `Sessions/`, `PCs/`, `NPCs/`, `Places/` und `Knowledge/` — niemals `Spoilers/`. Es baut die Startseite neu, setzt lesbare Seitentitel und Linktexte und entfernt interne Arbeitshinweise. Findet es Begriffe wie „Spielleiterbuch“ oder „Spoilers/“, bricht es ab, ohne etwas zu schreiben.
+Das Skript übernimmt nur `Sessions/`, `PCs/`, `NPCs/`, `Places/` und `Knowledge/` — niemals `Spoilers/`. Es baut die Startseite neu, setzt lesbare Seitentitel und Linktexte entfernt interne Arbeitshinweise sowie die Abschnitte „Öffentlich bekannt“ (Ortswissen aus dem Abenteuerbuch) und kopiert eingebettete Bilder mit. Findet es Begriffe wie „Spielleiterbuch“ oder „Spoilers/“, bricht es ab, ohne etwas zu schreiben.
 
 Nach dem Push baut die GitHub Action die Seite in etwa einer Minute neu (Quartz → GitHub Pages).
