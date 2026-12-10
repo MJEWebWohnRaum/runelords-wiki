@@ -76,13 +76,41 @@ for (const folder of Object.keys(folders)) {
 }
 const byName = new Map(notes.map((n) => [n.name, n]));
 
+// ---------- 1b. Bilder ----------
+// Eingebettete Bilder (![[bild.png|500]]) werden mitkopiert. Gesucht wird in allen
+// veröffentlichten Ordnern samt Unterordnern (z. B. NPCs/Anhänge/), niemals in Spoilers/.
+
+const imageExt = /\.(png|jpe?g|gif|webp|svg|avif)$/i;
+const imageIndex = new Map(); // Dateiname -> absoluter Pfad
+function indexImages(dir) {
+  if (!fs.existsSync(dir)) return;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) indexImages(full);
+    else if (imageExt.test(entry.name) && !imageIndex.has(entry.name)) imageIndex.set(entry.name, full);
+  }
+}
+for (const folder of Object.keys(folders)) indexImages(path.join(source, folder));
+
+const images = new Map(); // Zielpfad relativ zu content/ -> Quellpfad
+const missingImages = [];
+for (const n of notes) {
+  for (const m of n.body.matchAll(/!\[\[([^\]|#]+?)(?:\|[^\]]*)?\]\]/g)) {
+    const ref = m[1].trim();
+    if (!imageExt.test(ref)) continue;
+    const src = imageIndex.get(path.basename(ref));
+    if (src) images.set(path.join(n.folder, "Anhänge", path.basename(ref)), src);
+    else missingImages.push(`${n.folder}/${n.file}: ${ref}`);
+  }
+}
+
 // ---------- 2. Umwandeln ----------
 
 function transformBody(n) {
   let b = n.body;
 
-  // Erste H1 entfernen — Quartz zeigt den Titel selbst an.
-  b = b.replace(/^\s*# .+\n+/, "");
+  // Erste H1 entfernen (egal wo sie steht) — Quartz zeigt den Titel selbst an.
+  b = b.replace(/^# .+\n*/m, "");
   if (n.subtitle) b = `*${n.subtitle}*\n\n` + b;
 
   // Interne Arbeitsabschnitte entfernen.
@@ -184,4 +212,11 @@ for (const [rel, text] of pages) {
   fs.writeFileSync(p, text, "utf8");
 }
 
-console.log(`${pages.length} Seiten nach content/ geschrieben (Quelle: ${source}).`);
+for (const [rel, src] of images) {
+  const p = path.join(target, rel);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.copyFileSync(src, p);
+}
+
+console.log(`${pages.length} Seiten und ${images.size} Bilder nach content/ geschrieben (Quelle: ${source}).`);
+if (missingImages.length) console.warn(`Warnung: ${missingImages.length} Bild(er) nicht gefunden:\n  ` + missingImages.join("\n  "));
