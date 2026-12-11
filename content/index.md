@@ -11,7 +11,7 @@ Unsere Geschichte beginnt in **Sandpoint**, einer kleinen Küstenstadt in Varisi
 
 ## Zuletzt gespielt
 
-[[Session 02 - Blut unter den Schmetterlingen|Session 02 – Blut unter den Schmetterlingen]] — Goblins überfallen das Schwalbenschwanzfest in Sandpoint
+[[Session 03 - Das leere Grab|Session 03 – Das leere Grab]] — Goblin-Verhöre, eine entweihte Krypta und eine Spur nach Norden
 
 ## Die Gruppe
 
@@ -28,26 +28,41 @@ Unsere Geschichte beginnt in **Sandpoint**, einer kleinen Küstenstadt in Varisi
 
 - [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]] — Ein Rundgang am Vorabend des Schwalbenschwanzfests
 - [[Session 02 - Blut unter den Schmetterlingen|Session 02 – Blut unter den Schmetterlingen]] — Goblins überfallen das Schwalbenschwanzfest in Sandpoint
+- [[Session 03 - Das leere Grab|Session 03 – Das leere Grab]] — Goblin-Verhöre, eine entweihte Krypta und eine Spur nach Norden
 
 ## Personen
 
 - [[NPC Aldren Foxglove|Aldren Foxglove]] — Adliger aus Magnimar, den die Gruppe beim Goblin-Überfall auf das Schwalbenschwanzfest rettete.
 - [[NPC Ameiko Kaijitsu|Ameiko Kaijitsu]] — Wirtin des Rostigen Drachen in Sandpoint, bei der die Gruppe zum Schwalbenschwanzfest wohnt.
 - [[NPC Belor Hemlock|Belor Hemlock]] — Sheriff von Sandpoint.
+- [[NPC Ezakien Tobyn|Ezakien Tobyn]] — Früherer Priester von Sandpoint, beim großen Brand gestorben; seine Gebeine sind aus seiner Krypta verschwunden.
 - [[NPC Gorvis Schek|Gorvis Schek]] — Totengräber von Sandpoint, kümmert sich auch um die Müllabfuhr.
 - [[NPC Kendra Deverin|Kendra Deverin]] — Bürgermeisterin von Sandpoint.
 - [[NPC Magister Ilsoari Gandethus|Ilsoari Gandethus]] — Abenteurer im Ruhestand, Leiter der Turandarok-Akademie, zeigt gern seine Trophäensammlung im Keller.
 - [[NPC Marek Kesk|Marek Kesk]] — Goldschmied und Juwelier in Sandpoint, verheiratet mit Pennae Kesk.
 - [[NPC Pennae Kesk|Pennae Kesk]] — Haus- und Geschäftsfrau des Juweliers Marek Kesk in Sandpoint.
+- [[NPC Shalelu Andosana|Shalelu Andosana]] — Elfische Waldläuferin, die in den Wäldern um Sandpoint Goblins jagt.
 - [[NPC Vater Zantus|Vater Zantus]] — Priester der Desna, verantwortlich für die Weihe der neuen Kathedrale von Sandpoint.
+- [[NPC Volioker Briskalberd|Volioker Briskalberd]] — Zwergischer Schlosser in Sandpoint, der Durgan als Clansbruder aufnahm und ihm seine Werkstatt öffnete.
 
 ## Orte
 
+- [[Place Garnison|Garnison]] — Garnison von Sandpoint mit Zellen und Befragungsraum, Amtssitz von Sheriff Hemlock.
+- [[Place Junker's Edge|Junker's Edge]] — Klippe mit Schrott bei Sandpoint, an der sich Goblins herumtreiben.
 - [[Place Juwelier Kesk|Juwelier Kesk]] — Juweliergeschäft des Ehepaars Kesk in Sandpoint, verarbeitet Edelsteine aus der Umgebung.
 - [[Place Kathedrale von Sandpoint|Kathedrale von Sandpoint]] — Nach einem Brand neu gebaute Kathedrale mit Kapellen für sechs Götter, Weihe zum Schwalbenschwanzfest.
+- [[Place Locksmith|Locksmith]] — Schlosserei in Sandpoint.
+- [[Place Magnimar|Magnimar]] — Großer Stadtstaat und politisches Zentrum, an dem sich Sandpoint orientiert; Heimat von Aldren Foxglove.
+- [[Place Nettlewood|Nettlewood]] — Bekanntester der goblinverseuchten Wälder nördlich von Sandpoint.
+- [[Place Red Dog Smithy|Red Dog Smithy]] — Schmiede in Sandpoint mit einem grummeligen Schmied.
 - [[Place Rostiger Drache|Rostiger Drache]] — Gasthaus in Sandpoint unter Ameiko Kaijitsu, Quartier der Gruppe.
+- [[Place Sandpoint Boneyard|Sandpoint Boneyard]] — Friedhof neben der Kathedrale von Sandpoint; die Krypta von Ezakien Tobyn wurde entweiht und ausgeräumt.
 - [[Place Sandpoint|Sandpoint]] — Aufstrebende Küstenstadt in Varisia, Ausgangspunkt der Kampagne.
+- [[Place Thistletop|Thistletop]] — Goblin-Stützpunkt nördlich von Sandpoint: ein Turm auf einer kleinen Insel hinter dichtem Wald.
 - [[Place Turandarok-Akademie|Turandarok-Akademie]] — Halb Schule, halb Waisenhaus in Sandpoint, mit Schwerpunkt auf Allgemeinbildung.
+- [[Place Umgebung Sandpoint|Umgebung Sandpoint]] — Das Umland von Sandpoint an der Küste Varisias.
+- [[Place Weißer Hirsch|Weißer Hirsch]] — Großes neues Gasthaus in Sandpoint, Quartier von Aldren Foxglove.
+- [[Place Windsong Abbey|Windsong Abbey]] — Abtei, in der pazifistisch eingestellte Menschen aller Religionen Streitigkeiten friedlich beilegen.
 
 ## Wissen über die Welt
 

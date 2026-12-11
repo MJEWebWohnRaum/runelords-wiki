@@ -13,6 +13,8 @@ tags: [sandpoint, temple, desna]
 ## In der Kampagne
 
 Die alte Kathedrale ist abgebrannt, der Neubau ist noch nicht geweiht. Die Weihe soll am Tag des Schwalbenschwanzfests stattfinden, entsprechend war das Gebäude beim Besuch der Gruppe bereits geschmückt. [[PC Citral|Citral]] sang ein Lied über die Geschichte der Kathedrale und ihre Bedeutung für die Stadt.
+- Die alte Kapelle leitete der beliebte Priester **Ezakien Tobyn**. Er kam bei dem Brand ums Leben, der die Kapelle zerstörte.
+- Direkt neben der Kathedrale liegt der **Sandpoint Boneyard**, der Friedhof über dem Turandarok-Fluss.
 
 ## Götter und Schreine
 

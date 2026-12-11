@@ -11,6 +11,9 @@ tags: [sandpoint, varisia]
 ## Was die Gruppe weiß
 
 Sandpoint ist ein aufstrebender Ort an der Küste, erreichbar per Schiff. Politisch führt das Bürgermeisteramt die Geschäfte. Die Glasbrennerei ist eines der wirtschaftlichen Standbeine, daneben gibt es eine Werft, eine Brauerei und Edelsteine aus der Umgebung, die vor Ort verarbeitet werden.
+- **Lage:** größte Stadt an der Lost Coast, etwa 50 Meilen nordöstlich von Magnimar, an einer natürlichen Bucht zwischen Klippen. Entstanden aus einem großen Varisianer-Lagerplatz im Schatten eines alten Turmrests, den die Varisianer für einen Leuchtturm halten und **Old Light** nennen.
+- **Einwohner:** rund 1.240, überwiegend Menschen, dazu Halblinge, Elfen, Zwerge, Gnome, Halbelfen und Halborks.
+- **Führung:** Bürgermeisterin **Kendra Deverin**, Sheriff **Belor Hemlock**. 
 
 ## Bekannte Orte
 
@@ -28,7 +31,7 @@ Sandpoint ist ein aufstrebender Ort an der Küste, erreichbar per Schiff. Politi
 | Savah’s Armory | Waffen und Rüstungen, Savah Bevaniky |
 | Two Knight Brewery | Brauerei der Deverins, beliefert alle Tavernen |
 | Sandpoint Shipyard | Werft der Familie Valdemar |
-
+![[Pasted image 20261210214528.png|750]]
 ## Schwalbenschwanzfest
 
 Stadtfest, zu dem die Gruppe angereist ist. Am Festtag soll die neue Kathedrale geweiht werden. Die Festlichkeiten beginnen am Abend.

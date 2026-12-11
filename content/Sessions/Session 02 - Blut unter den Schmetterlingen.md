@@ -30,9 +30,9 @@ Während der Reden entdeckten Citral und Quen abseits einen versteckten Goblin, 
 
 ## Der Hilferuf
 
-Ein Schrei abseits des Versammlungsplatzes führte die Gruppe zu einem Adligen aus Magnimar, der von einem Goblin-Boss auf einem „Goblin-Hund" sowie weiteren Goblins angegriffen wurde. Die Gruppe verschaffte dem Adligen die Flucht und bekämpfte die restlichen Goblins — den Boss streckte Cordaina nieder.
+Ein Schrei abseits des Versammlungsplatzes führte die Gruppe zu einem Adligen aus Magnimar, [[NPC Aldren Foxglove|Aldren Foxglove]], der von einem Goblin-Boss auf einem „Goblin-Hund" sowie weiteren Goblins angegriffen wurde. Die Gruppe verschaffte dem Adligen die Flucht und bekämpfte die restlichen Goblins — den Boss streckte Cordaina nieder.
 
 ## Offene Fäden
 
-- Wer der Adlige aus Magnimar ist und warum er angegriffen wurde, ist offen.
+- Warum Aldren angegriffen wurde, ist offen.
 - Herkunft und Ziel des Goblin-Bosses und seiner Truppe sind ungeklärt.
