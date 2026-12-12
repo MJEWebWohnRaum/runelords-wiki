@@ -7,8 +7,23 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const source = process.argv[2] ?? "D:/Data/Dropbox/00ObsidianVault/2-areas/rpg/runelords";
 const target = path.join(repoRoot, "content");
+
+// Kein Argument gegeben: den Vault-Pfad nehmen, der auf dieser Maschine existiert
+// (Windows-Dropbox oder Mac-Dropbox). Existiert keiner der beiden, Fehler mit beiden
+// geprüften Pfaden zeigen statt stillschweigend einen falschen zu nehmen.
+const knownVaultPaths = [
+  "D:/Data/Dropbox/00ObsidianVault/2-areas/rpg/runelords",
+  "/Users/marcelje/Library/CloudStorage/Dropbox/00ObsidianVault/2-areas/rpg/runelords",
+];
+const source = process.argv[2] ?? knownVaultPaths.find((p) => fs.existsSync(p));
+if (!source) {
+  throw new Error(
+    `Keiner der bekannten Vault-Pfade existiert auf dieser Maschine:\n  ` +
+      knownVaultPaths.join("\n  ") +
+      `\nPfad explizit als Argument übergeben: node scripts/publish.mjs <Pfad>`,
+  );
+}
 
 // Nur diese Ordner gehen raus. Spoilers/ (Spielleiterbuch) ist bewusst NICHT dabei.
 const folders = {
