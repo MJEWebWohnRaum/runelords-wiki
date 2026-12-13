@@ -12,7 +12,7 @@ tags: [sandpoint, varisia, region]
 ## In der Kampagne
 
 Das Umland rund um [[Place Sandpoint|Sandpoint]]. Die Gruppe kam per Schiff an der Küste an ([[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]]). Die Kampagne soll sich vor allem im Südwesten von Varisia abspielen.
-![[Pasted image 20261210214947.png|750]]
+ ![[Pasted image 20261210214947.png|750]]
 ## Bekannte Orte in der Umgebung
 
 *Wird ergänzt, sobald die Gruppe Orte außerhalb der Stadt kennenlernt.*

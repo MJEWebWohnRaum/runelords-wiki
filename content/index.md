@@ -11,7 +11,7 @@ Unsere Geschichte beginnt in **Sandpoint**, einer kleinen Küstenstadt in Varisi
 
 ## Zuletzt gespielt
 
-[[Session 03 - Das leere Grab|Session 03 – Das leere Grab]] — Goblin-Verhöre, eine entweihte Krypta und eine Spur nach Norden
+[[Session 04 - Die weiße Hexe von Thistletop|Session 04 – Die weiße Hexe von Thistletop]] — Ein Goblin-Handel, Nualias Ende und ein Dämon hinter Stein
 
 ## Die Gruppe
 
@@ -29,6 +29,7 @@ Unsere Geschichte beginnt in **Sandpoint**, einer kleinen Küstenstadt in Varisi
 - [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]] — Ein Rundgang am Vorabend des Schwalbenschwanzfests
 - [[Session 02 - Blut unter den Schmetterlingen|Session 02 – Blut unter den Schmetterlingen]] — Goblins überfallen das Schwalbenschwanzfest in Sandpoint
 - [[Session 03 - Das leere Grab|Session 03 – Das leere Grab]] — Goblin-Verhöre, eine entweihte Krypta und eine Spur nach Norden
+- [[Session 04 - Die weiße Hexe von Thistletop|Session 04 – Die weiße Hexe von Thistletop]] — Ein Goblin-Handel, Nualias Ende und ein Dämon hinter Stein
 
 ## Personen
 
@@ -36,11 +37,14 @@ Unsere Geschichte beginnt in **Sandpoint**, einer kleinen Küstenstadt in Varisi
 - [[NPC Ameiko Kaijitsu|Ameiko Kaijitsu]] — Wirtin des Rostigen Drachen in Sandpoint, bei der die Gruppe zum Schwalbenschwanzfest wohnt.
 - [[NPC Belor Hemlock|Belor Hemlock]] — Sheriff von Sandpoint.
 - [[NPC Ezakien Tobyn|Ezakien Tobyn]] — Früherer Priester von Sandpoint, beim großen Brand gestorben; seine Gebeine sind aus seiner Krypta verschwunden.
+- [[NPC Gogmört|Gogmört]] — Goblin-Schamane und Berater des Häuptlings von Thistletop, der sich der Gruppe ergab und einen Handel anbot.
 - [[NPC Gorvis Schek|Gorvis Schek]] — Totengräber von Sandpoint, kümmert sich auch um die Müllabfuhr.
 - [[NPC Kendra Deverin|Kendra Deverin]] — Bürgermeisterin von Sandpoint.
 - [[NPC Magister Ilsoari Gandethus|Ilsoari Gandethus]] — Abenteurer im Ruhestand, Leiter der Turandarok-Akademie, zeigt gern seine Trophäensammlung im Keller.
 - [[NPC Marek Kesk|Marek Kesk]] — Goldschmied und Juwelier in Sandpoint, verheiratet mit Pennae Kesk.
+- [[NPC Nualia|Nualia]] — Aasimar und Ziehtochter von Vater Tobyn, die aus Rache Sandpoint Lamashtu opfern wollte; in Thistletop von der Gruppe besiegt.
 - [[NPC Pennae Kesk|Pennae Kesk]] — Haus- und Geschäftsfrau des Juweliers Marek Kesk in Sandpoint.
+- [[NPC Runelord Karzoug|Runelord Karzoug]] — Thassilonischer Runelord der Gier, Herrscher über Shalast; in seinem Namen wurde der Turm von Thistletop erbaut.
 - [[NPC Shalelu Andosana|Shalelu Andosana]] — Elfische Waldläuferin, die in den Wäldern um Sandpoint Goblins jagt.
 - [[NPC Vater Zantus|Vater Zantus]] — Priester der Desna, verantwortlich für die Weihe der neuen Kathedrale von Sandpoint.
 - [[NPC Volioker Briskalberd|Volioker Briskalberd]] — Zwergischer Schlosser in Sandpoint, der Durgan als Clansbruder aufnahm und ihm seine Werkstatt öffnete.
@@ -63,6 +67,7 @@ Unsere Geschichte beginnt in **Sandpoint**, einer kleinen Küstenstadt in Varisi
 - [[Place Umgebung Sandpoint|Umgebung Sandpoint]] — Das Umland von Sandpoint an der Küste Varisias.
 - [[Place Weißer Hirsch|Weißer Hirsch]] — Großes neues Gasthaus in Sandpoint, Quartier von Aldren Foxglove.
 - [[Place Windsong Abbey|Windsong Abbey]] — Abtei, in der pazifistisch eingestellte Menschen aller Religionen Streitigkeiten friedlich beilegen.
+- [[Place Xin-Shalast|Xin-Shalast]] — Kaiserstadt des Runelords Karzoug mit goldenen Dächern; soll noch irgendwo in Varisia existieren.
 
 ## Wissen über die Welt
 

@@ -41,6 +41,48 @@ Lazaren und [[PC Cordaina Adorac|Cordaina]] haben als Kinder viel im Boneyard vo
 
 - [[Session 01 - Ankunft in Sandpoint|Session 01]]: Beim Stadtrundgang versah Lazaren die Tür des [[Place Juwelier Kesk|Juweliergeschäfts]] mit einem Alarm, nachdem [[NPC Pennae Kesk|Pennae Kesk]] ihren Mann wegen der offen gelassenen Tür gescholten hatte.
 
+## Besitz
+### Zugriff auf Zauberbuch von [[NPC Magister Ilsoari Gandethus |  Magister  Gandethus]]  mit:
+#### 1st Level
+Alarm
+Burning Hands
+Charm Person
+Chromatic Orb
+Color Spray
+Comprehend Languages
+Fog Cloud
+Find Familiar
+False Life
+Illusory Script
+Floating Disk
+#### 2nd Level
+Alter Self
+Arcane Lock
+Blindness / Deafness
+Blur
+Cloud of Daggers
+Misty Step
+Flaming Sphere
+Rope Trick*
+### Zauberbuch der 2. Hexe von Thiletop
+Comprehend Language
+Floating Disk
+Indentify
+Silent Image
+See Invis
+Sleep
+Spider Climb
+
+### Firecrackers
+​**Firework – Firecracker** 
+​These small paper or cloth cylinders or spheres are filled with a tiny charge of black powder. One round after lighting the firecracker using the Utilize action you make a ranged weapon attack or throw in any direction up to 10 ft., where the firework detonates with a loud bang, if you made a successful attack, it deals 1d4 points of fire damage to a creature. The target creature must also make a DC 11 Constitution save or is deafened until the start of your next turn.
+​A firecracker counts as an improvised weapon.
+​Notes: Damage: Fire   x3 
+​**Fireworks - Skyrocket   x2** 
+​When lit using the Utilize action, this foot-long wooden tube begins to shake and emit a handful of white sparks, shedding light as a torch. One round later it takes flight, moving at a speed of 90 feet for 1d6 rounds or until it hits a creature or solid object (whichever comes first) before loudly exploding in a burst of light and sound, dealing 2d6 points of fire damage in a 10-foot-radius burst (DC 12 Dexterity save halves the damage). Anyone who takes damage from the explosion is either blinded (1-3 on a d6) or deafened (4-6) on a d6 until the end of its next round.
+​The explosion can be heard up to 100 feet away.
+​Notes: Damage: Fire
+
 ---
 
 *Stand: Session 01 (26.11.2026).*
