@@ -97,3 +97,13 @@ Schließlich öffnete die Gruppe die Steintür ohne Griffe. Dahinter wartete der
 - Nualias Tagebuch ist noch nicht vollständig ausgewertet.
 - Karzoug, Xin-Shalast und die Magic-Mouth-Nachricht: Was ist Karzougs „letztes Werk“?
 - Loot: Bronzehelm (300 Pfund, rund 3000 gp), Perle für Lazaren, das befreite Pferd.
+- Warum haben die Wachen am Nordtor ihren Posten verlassen? Hemlock befragt sie noch.
+ - Verschiedene Goblinstämme haben zusammengearbeitet, was sehr untypisch ist.
+- Im Hagfish hat man angeblich etwas für die Gruppe vorbereitet.
+- Aldren Foxglove will sich in den nächsten Tagen erkenntlich zeigen.
+- **Lazaren** schreibt in den nächsten Tagen tagsüber Zauber aus Ilsoaris Zauberbuch ab. Ilsoari bietet auch Schriftrollen an.
+- **Cordaina** beginnt morgen um 8 Uhr ihre Lehre bei den Kesks (ohne Rüstung) und darf Glasscherben und Draht zum Basteln mitnehmen.
+- **Citral** hat dem Theaterdirektor ein, zwei Lieder über die Heldengruppe zugesagt.
+- **Durgan** kann bei Volioker Briskalberd arbeiten und hat dort eine Esse.
+- Die Gruppe hat 20 % Rabatt beim Waffen- und Rüstungshändler (noch nicht eingelöst). Die Stadt will die Kosten ihres Aufenthalts übernehmen.
+- Loot noch zu verteilen: der Kurzbogen des Goblin-Bosses mit zehn Pfeilen.

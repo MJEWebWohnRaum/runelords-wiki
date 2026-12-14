@@ -26,6 +26,7 @@ Unsere Geschichte beginnt in **Sandpoint**, einer kleinen Küstenstadt in Varisi
 
 ## Alle Spielberichte
 
+- [[Offene Punkte|Offene Punkte]]
 - [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]] — Ein Rundgang am Vorabend des Schwalbenschwanzfests
 - [[Session 02 - Blut unter den Schmetterlingen|Session 02 – Blut unter den Schmetterlingen]] — Goblins überfallen das Schwalbenschwanzfest in Sandpoint
 - [[Session 03 - Das leere Grab|Session 03 – Das leere Grab]] — Goblin-Verhöre, eine entweihte Krypta und eine Spur nach Norden
