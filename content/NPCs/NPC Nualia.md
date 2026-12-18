@@ -17,7 +17,7 @@ tags: [aasimar, lamashtu, thistletop, sandpoint]
 
 Zuerst kannte die Gruppe Nualia nur aus [[NPC Gogmört|Gogmörts]] Beschreibung: eine große Hexe mit weißen Haaren und Narben am Bauch, die dem Goblin-Häuptling den Kopf verdreht hatte und mit einem Elfen liiert sein soll. Im zweiten Untergeschoss von Thistletop stellte die Gruppe sie in ihrem Studierzimmer. Nualia kämpfte mit zwei Hunden an ihrer Seite und wurde besiegt.
 
-Bei ihr fanden sich ihr Tagebuch und ein *Sihedron-Medaillon*. Nualia ist verantwortlich für Tobyns Tod und für den Brand vor zehn Jahren. Sie wollte Sandpoint [[Kerngottheiten Golarion|Lamashtu]] opfern, um selbst ein Dämon zu werden, und den Barghest befreien, der unter Thistletop gebannt ist. Wo Tobyns Gebeine aus der Krypta geblieben sind, ist weiterhin offen.
+Bei ihr fanden sich ihr Tagebuch und ein *Sihedron-Medaillon*. Nualia ist verantwortlich für Tobyns Tod und für den Brand vor zehn Jahren. Sie wollte Sandpoint [[Kerngottheiten Golarion|Lamashtu]] opfern, um selbst ein Dämon zu werden, und den Barghest befreien, der unter Thistletop gebannt ist. Tobyns Gebeine aus der Krypta hat sie laut dem Tagebuch von [[NPC Tsuto Kaijitsu|Tsuto Kaijitsu]] (Session 05) am Schrein von Thistletop verbrannt. Das soll ihre Verwandlung in Gang gesetzt haben, eine Hand hatte sich demnach bereits verändert.
 
 ## Hintergrund
 

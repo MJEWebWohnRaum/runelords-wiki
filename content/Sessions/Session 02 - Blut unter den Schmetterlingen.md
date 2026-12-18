@@ -6,6 +6,9 @@ title: "Session 02 – Blut unter den Schmetterlingen"
 
 *Datum: 03.12.2026 (Golarion: 23. Rova 4702 AR)*
 
+> [!summary] Kurz gesagt
+> Am Festtag misst sich die Gruppe in Wettkämpfen vom Dosenwerfen bis zum Blaubeerkuchen-Wettessen, bei dem Quen knapp Zweiter wird. Beim Freilassen der Schmetterlinge an der Kathedrale entdecken Citral und Quen einen Goblin, der gerade einen Hund getötet hat. Kurz darauf überfällt eine Goblin-Horde das Fest und versucht, den Feuerwerkswagen anzuzünden, die Gruppe schlägt den Angriff zurück. Ein Schrei führt sie zum Adligen Aldren Foxglove aus Magnimar, den ein Goblin-Boss auf einem Goblin-Hund bedrängt. Die Gruppe verschafft ihm die Flucht, Cordaina streckt den Boss nieder.
+
 Nach dem Vorabend aus [[Session 01 - Ankunft in Sandpoint|Session 01 – Ankunft in Sandpoint]] brach für die Gruppe der Tag des Schwalbenschwanzfests an — genau das, worauf sie am Abend zuvor schon eingestimmt worden war.
 
 ## Frühstück und Festbeginn

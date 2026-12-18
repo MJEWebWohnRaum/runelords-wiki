@@ -5,6 +5,8 @@ aliases: ["Shalelu"]
 tags: [elf, ranger, goblins]
 ---
 
+![[Pasted image 20261217200440.png|353]]
+
 **Rolle:** Waldläuferin
 **Ort:** Wälder nördlich von [[Place Sandpoint|Sandpoint]] ([[Place Umgebung Sandpoint|Umgebung Sandpoint]])
 **Erwähnt in:** [[Session 03 - Das leere Grab|Session 03 – Das leere Grab]]

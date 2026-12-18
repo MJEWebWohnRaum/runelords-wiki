@@ -6,6 +6,9 @@ title: "Session 04 – Die weiße Hexe von Thistletop"
 
 *Datum: 12.12.2026 (Golarion: 25. Rova 4702 AR)*
 
+> [!summary] Kurz gesagt
+> Auf dem Weg nach Thistletop übersteht die Gruppe einen Wolfsüberfall und nimmt im Heckenlabyrinth den Goblin-Schamanen Gogmört gefangen, der einen Handel anbietet. Mit seiner Hilfe besiegt sie den Häuptling, und Gogmört zieht die Goblins von Thistletop ab. Im Turm erledigt die Gruppe einen Bugbear-Scharfschützen und die Feuerhexe und findet Kriegspläne gegen Sandpoint sowie Erpresserbriefe. In einem älteren, thassilonischen Untergeschoss besiegt sie die Oberhexe Nualia, Tobyns Ziehtochter, die Sandpoint Lamashtu opfern und selbst ein Dämon werden wollte. Wandbilder und eine sprechende Statue zeugen vom Runelord Karzoug und seiner Kaiserstadt Xin-Shalast. Hinter einer Steintür bleibt ein gebannter Barghest zurück, als die Gruppe sich auf den Rückweg nach Sandpoint macht.
+
 Am Ende von [[Session 03 - Das leere Grab|Session 03 – Das leere Grab]] hatte sich die Gruppe entschieden, noch am selben Nachmittag aufzubrechen und der Spur aus der entweihten Krypta von [[NPC Ezakien Tobyn|Vater Tobyn]] nach Norden zu folgen. Die wahrscheinlichste Richtung war [[Place Thistletop|Thistletop]]. Dass sie die Nacht im Wald verbringen würde, war allen klar. Am Ende dieser Session kennt die Gruppe den Namen der „Langhaxe“, die hinter den Goblins steckt, und weiß, dass unter dem Goblinturm etwas sehr viel Älteres liegt.
 
 ## Eine Nacht im Kaninchenzelt

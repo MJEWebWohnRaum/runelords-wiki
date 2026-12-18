@@ -6,6 +6,9 @@ title: "Session 01 – Ankunft in Sandpoint"
 
 *Datum: 26.11.2026 (Golarion: 22. Rova 4702 AR)*
 
+> [!summary] Kurz gesagt
+> Die Gruppe kommt per Schiff in Sandpoint an, am Vorabend des Schwalbenschwanzfests, und stellt sich einander vor. Sie bezieht Zimmer im Rostigen Drachen bei Wirtin Ameiko Kaijitsu. Citral führt durch die Stadt: zur Turandarok-Akademie mit Magister Ilsoari Gandethus, zur Glasbrennerei und zum Juwelier der Kesks, wo Lazaren die Ladentür mit einem Alarm versieht. An der neu gebauten Kathedrale, die am Festtag geweiht werden soll, singt Citral über ihre Geschichte und die sieben Schreine. Der Abend endet beim Curry-Lachs im Rostigen Drachen, alle sind bereit für das Fest.
+
 Auftakt der neuen DnD-Kampagne in Golarion. Spielleiter Thomas führte die Gruppe an die Küste von Varisia, genauer nach [[Place Sandpoint|Sandpoint]], einem aufstrebenden Küstenort. Die Kampagne soll sich vor allem im Südwesten der Region abspielen. Die Gruppe kam per Schiff an, gerade rechtzeitig zum Schwalbenschwanzfest, das am folgenden Tag ansteht.
 
 ## Die Gesellschaft stellt sich vor

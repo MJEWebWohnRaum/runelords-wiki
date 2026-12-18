@@ -6,6 +6,9 @@ title: "Session 03 – Das leere Grab"
 
 *Datum: 10.12.2026 (Golarion: 24. Rova 4702 AR)*
 
+> [!summary] Kurz gesagt
+> Nach dem Überfall stellt sich der gerettete Adlige als Aldren Foxglove vor, und Sheriff Hemlock bittet die Gruppe, ein paar Tage in Sandpoint zu bleiben. Cordaina wird als Heldin des Abends gefeiert, Lazaren darf aus Magister Ilsoaris Zauberbuch abschreiben, Durgan findet bei Volioker eine Werkstatt und Cordaina eine Lehrstelle bei den Kesks. Im Verhör in der Garnison erzählt ein Goblin von einer „Langhaxe“, die die Goblins in die Stadt geführt hat und dann zum Friedhof ging. Vater Zantus zeigt der Gruppe die entweihte Krypta von Vater Tobyn: Der Sarkophag ist leer, zurück bleiben Goblinspuren, Stiefelabdrücke und eine schwarze Robe. Durgans Wiesel folgt der Spur nach Norden Richtung Thistletop. Die Gruppe bricht noch am selben Nachmittag auf.
+
 Die Session setzte unmittelbar nach dem Goblin-Überfall aus [[Session 02 - Blut unter den Schmetterlingen|Session 02 – Blut unter den Schmetterlingen]] ein. Der Adlige aus [[Place Magnimar|Magnimar]], dem die Gruppe die Flucht ermöglicht hatte, war nicht weit gekommen. Und der Goblin-Boss, den [[PC Cordaina Adorac|Cordaina]] niedergestreckt hatte, sollte nicht der letzte Goblin sein, mit dem die Gruppe an diesem Tag zu tun bekam. Die offene Frage aus der letzten Session, wer der Adlige ist, wurde gleich zu Beginn beantwortet.
 
 ## Der Dank des Adligen

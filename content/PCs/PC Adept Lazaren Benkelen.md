@@ -44,31 +44,31 @@ Lazaren und [[PC Cordaina Adorac|Cordaina]] haben als Kinder viel im Boneyard vo
 ## Besitz
 ### Zugriff auf Zauberbuch von [[NPC Magister Ilsoari Gandethus |  Magister  Gandethus]]  mit:
 #### 1st Level
-Alarm
+~~Alarm~~
 Burning Hands
-Charm Person
+~~Charm Person~~
 Chromatic Orb
-Color Spray
-Comprehend Languages
-Fog Cloud
-Find Familiar
-False Life
-Illusory Script
+~~Color Spray~~ 1
+~~Comprehend Languages~~
+~~Fog Cloud~~1
+~~Find Familiar~~
+~~False Life~~
+~~Illusory Script~~
 Floating Disk
 #### 2nd Level
-Alter Self
-Arcane Lock
-Blindness / Deafness
-Blur
+~~Alter Self 2
+~~Arcane Lock 2
+~~Blindness / Deafness 2
+~~Blur 2
 Cloud of Daggers
-Misty Step
+~~Misty Step 2
 Flaming Sphere
-Rope Trick*
+~~Rope Trick 2
 ### Zauberbuch der 2. Hexe von Thiletop
 Comprehend Language
 Floating Disk
 Indentify
-Silent Image
+~~Silent Image~~
 See Invis
 Sleep
 Spider Climb
