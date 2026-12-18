@@ -48,11 +48,7 @@ Citral sang ein Lied über die Geschichte der Kathedrale und ihre Bedeutung für
 
 Zurück im Rostigen Drachen bestellten die meisten den Curry-Lachs als Vorspeise und Hauptgang und tauschten beim Abendessen ihre ersten Eindrücke von der Stadt aus. Die Festlichkeiten beginnen am Abend, Ameiko hält die Stimmung im Haus hoch. Die Gruppe macht sich bereit für das Schwalbenschwanzfest.
 
-## Offene Fäden
-
-- **Cordaina** will nach dem Fest klären, ob es Arbeit als Wache oder als Schmiedin gibt.
-- **Lazaren** will nach dem Fest über das Abschreiben von Zaubern aus dem Buch eines Magiers sprechen.
-- **Drakthar und Cordaina** arbeiten eine gemeinsame Vorgeschichte aus, einen früheren Trainingseinsatz.
+## Organisatorisches
 
 **Regelhinweise aus der Session:** Crafting läuft vor allem über Geld und Zeit. Je nach Ort müssen bestimmte Materialien verfügbar sein. Zauberbücher und Schriftrollen müssen gefunden oder von jemandem mit passenden Fähigkeiten hergestellt werden. Verfügbare Sprachen sind unter anderem Goblin, Common, Elfisch und Celestial. Cordainas Trefferpunkte wurden korrigiert.
 

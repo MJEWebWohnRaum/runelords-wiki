@@ -27,16 +27,16 @@ Sammelt die offenen Fäden aller Sessions. Erledigtes wird hier abgehakt und ble
 
 - [x] Wer ist die „Langhaxe“, die die Goblins in die Stadt geführt hat und dann zum Friedhof ging? Und wer ist die zweite Person, die den Stämmen Ruhm und Reichtum versprochen hat?
 - [x] Wohin sind Vater Tobyns Gebeine verschwunden, wer hat die Krypta entweiht, und woher kamen die beiden Skelette?
-- [ ] Die schwarze Robe mit den entfernten Aufnähern: Zu wem gehört sie, und ist sie magisch? Lazaren trägt sie auf seinem Stab, ohne sie anzufassen.
+- [/] Die schwarze Robe mit den entfernten Aufnähern: Zu wem gehört sie, und ist sie magisch? Lazaren trägt sie auf seinem Stab, ohne sie anzufassen. 🛫 2026-12-18
 - [x] Die Spur führt nach Norden, vermutlich Richtung Thistletop. Bricht die Gruppe noch heute Nachmittag auf?
 - [x] Warum haben die Wachen am Nordtor ihren Posten verlassen? Hemlock befragt sie noch. 🛫 2026-12-17 ✅ 2026-12-18
 - [x] Verschiedene Goblinstämme haben zusammengearbeitet, was sehr untypisch ist.
 - [ ] Im Hagfish hat man angeblich etwas für die Gruppe vorbereitet.
-- [ ] Aldren Foxglove will sich in den nächsten Tagen erkenntlich zeigen.
-- [ ] **Lazaren** schreibt in den nächsten Tagen tagsüber Zauber aus Ilsoaris Zauberbuch ab. Ilsoari bietet auch Schriftrollen an.
-- [ ] **Cordaina** beginnt morgen um 8 Uhr ihre Lehre bei den Kesks (ohne Rüstung) und darf Glasscherben und Draht zum Basteln mitnehmen. #runelords #offene-punkte #project/RotRL
+- [/] Aldren Foxglove will sich in den nächsten Tagen erkenntlich zeigen. 🛫 2026-12-18
+- [/] **Lazaren** schreibt in den nächsten Tagen tagsüber Zauber aus Ilsoaris Zauberbuch ab. Ilsoari bietet auch Schriftrollen an. 🛫 2026-12-18
+- [/] **Cordaina** beginnt morgen um 8 Uhr ihre Lehre bei den Kesks (ohne Rüstung) und darf Glasscherben und Draht zum Basteln mitnehmen. 🛫 2026-12-18 #runelords #offene-punkte #project/RotRL
 - [ ] **Citral** hat dem Theaterdirektor ein, zwei Lieder über die Heldengruppe zugesagt.
-- [ ] **Durgan** kann bei Volioker Briskalberd arbeiten und hat dort eine Esse.
+- [/] **Durgan** kann bei Volioker Briskalberd arbeiten und hat dort eine Esse. 🛫 2026-12-18
 - [ ] Die Gruppe hat 20 % Rabatt beim Waffen- und Rüstungshändler (noch nicht eingelöst). Die Stadt will die Kosten ihres Aufenthalts übernehmen.
 - [/] Loot noch zu verteilen: der Kurzbogen des Goblin-Bosses mit zehn Pfeilen. 🛫 2026-12-17
 
@@ -65,12 +65,12 @@ Sammelt die offenen Fäden aller Sessions. Erledigtes wird hier abgehakt und ble
 - [ ] Laut Tsutos Tagebuch führt ein Schmugglertunnel unter die Glasbrennerei seines Vaters in Sandpoint. Er wollte ihn für den Angriff auf die Stadt nutzen. Ist der Tunnel noch offen?
 - [ ] Tsuto wollte für den Angriff die Hilfe eines Quasits holen, der Kreaturen „von unten“ durch den Tunnel schicken kann. Was lauert dort unten?
 - [ ] Hemlock bittet die Gruppe, dem Quasit nachzugehen, und will bei Bürgermeisterin Deverin eine Belohnung erwirken.
-- [ ] Wie genau starb Ameikos Vater in der Glasbrennerei? Er ist in der Kathedrale aufgebahrt.
-- [ ] Ameiko erbt Besitz und Pflichten ihres Vaters, einschließlich seines Sitzes im Stadtrat.
-- [ ] Tsuto sitzt in der Garnison und droht mit dem Zorn seiner Geliebten. Weiß er, dass Nualia tot ist?
+- [/] Wie genau starb Ameikos Vater in der Glasbrennerei? Er ist in der Kathedrale aufgebahrt. 🛫 2026-12-18
+- [/] Ameiko erbt Besitz und Pflichten ihres Vaters, einschließlich seines Sitzes im Stadtrat. 🛫 2026-12-18
 - [ ] Der Söldner Orik ist auf freiem Fuß.
 - [ ] [[NPC Malfeshnekor|Malfeshnekor]]/Barghest: Bann per hohem Feuerkreis möglich, aber gefährlich. Cordainas Plan, Lazaren unwahrnehmbar in den Beschwörungsraum zu bringen, hat beim ersten Test mit Quen nicht funktioniert. Hemlock weiß nichts vom Barghest und vom Runelord.
 - [ ] Die *Robe of Bones* ist leer. Wer kann neue Aufnäher herstellen?
 - [ ] **Cordaina** muss die versäumte Lehre bei den Kesks klären.
-- [ ] **Lazaren** braucht 300 gp, um Zauber abzuschreiben. **Durgan** will in der Downtime für Cordaina eine *+1-Waffe* herstellen (Regelfrage offen, siehe unten).
+- [/] **Lazaren** braucht 300 gp, um Zauber abzuschreiben. **Durgan** will in der Downtime für Cordaina eine *+1-Waffe* herstellen (Regelfrage offen, siehe unten). 🛫 2026-12-18
 - [ ] Nach Quasit und Malfeshnekor (Rest von Teil 1) folgen zwei Wochen Crafting-Downtime. Was will jede Figur in der Zeit tun?
+- [ ] [[NPC Aldren Foxglove|Aldren]] hat uns nach [[Place Magnimar|Magnimar]] eingeladen

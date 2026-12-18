@@ -84,29 +84,3 @@ In einem halb unter Wasser stehenden Raum lagen Schätze: eine Perle, die Lazare
 Schließlich öffnete die Gruppe die Steintür ohne Griffe. Dahinter wartete der Barghest, ein großer Dämon. Er wollte sich auf die Gruppe stürzen, doch eine unsichtbare Wand hielt ihn zurück. Der Raum ist sein Beschwörungsraum, und er kommt nicht heraus. Um die Bannung zu studieren, hätte Lazaren hineingehen müssen, und das war zu gefährlich. Die Gruppe verschloss die Tür per *Mage Hand* wieder und ging.
 
 Über die behelfsmäßig wiederhergestellte Brücke lotste die Gruppe auch das Pferd zurück und machte sich auf den Rückweg nach Sandpoint. Unterwegs rechnet sie damit, dem zurückkehrenden Elfen und seinem Goblin-Trupp zu begegnen.
-
-## Offene Fäden
-
-- Der Elf ist mit einem Goblin-Trupp unterwegs und wird zurückerwartet. Was ist seine Vendetta, wen will er retten oder überzeugen?
-- Die Erpresserbriefe an einen Vater in Sandpoint: Wer ist der Vater, und womit wird er erpresst? Citral hat die Briefe.
-- Wem gehört das Tuch mit den Initialen „T.K.“?
-- Wer bewohnte das kürzlich geräumte Zimmer, der fünfte „Anführer“?
-- Tobyns Gebeine wurden in Thistletop nicht gefunden.
-- Die Glasbrennerei in Sandpoint ist auf der Kriegskarte eingekreist. Der Angriffsplan der Goblinstämme ist bekannt.
-- Gogmört soll Häuptling werden. Die Gruppe schuldet ihm nach Ende der Sache seine Ausrüstung. Hält er seinen Teil der Abmachung?
-- Der Barghest sitzt hinter der Steintür gebannt, die Gruppe hat die Tür nur per *Mage Hand* verschlossen.
-- Im verschlossenen Zimmer mit den Knochen lauert etwas mit Tentakeln.
-- Das Sihedron-Medaillon schützt, aber jemand Unbekanntes kann seinen Träger beobachten. Wer ist das?
-- Nualias Tagebuch ist noch nicht vollständig ausgewertet.
-- Karzoug, Xin-Shalast und die Magic-Mouth-Nachricht: Was ist Karzougs „letztes Werk“?
-- Loot: Bronzehelm (300 Pfund, rund 3000 gp), Perle für Lazaren, das befreite Pferd.
-- Warum haben die Wachen am Nordtor ihren Posten verlassen? Hemlock befragt sie noch.
- - Verschiedene Goblinstämme haben zusammengearbeitet, was sehr untypisch ist.
-- Im Hagfish hat man angeblich etwas für die Gruppe vorbereitet.
-- Aldren Foxglove will sich in den nächsten Tagen erkenntlich zeigen.
-- **Lazaren** schreibt in den nächsten Tagen tagsüber Zauber aus Ilsoaris Zauberbuch ab. Ilsoari bietet auch Schriftrollen an.
-- **Cordaina** beginnt morgen um 8 Uhr ihre Lehre bei den Kesks (ohne Rüstung) und darf Glasscherben und Draht zum Basteln mitnehmen.
-- **Citral** hat dem Theaterdirektor ein, zwei Lieder über die Heldengruppe zugesagt.
-- **Durgan** kann bei Volioker Briskalberd arbeiten und hat dort eine Esse.
-- Die Gruppe hat 20 % Rabatt beim Waffen- und Rüstungshändler (noch nicht eingelöst). Die Stadt will die Kosten ihres Aufenthalts übernehmen.
-- Loot noch zu verteilen: der Kurzbogen des Goblin-Bosses mit zehn Pfeilen.

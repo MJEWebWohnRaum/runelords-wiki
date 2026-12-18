@@ -87,21 +87,6 @@ Citral wusste dazu einiges. Die Wälder im Norden sind von Goblins verseucht, am
 
 Citral holte eine Karte hervor und zeigte das [[Place Umgebung Sandpoint|Umland]] und den Weg. Den Küstenweg rät man ab, dort gab es schon mehr als einen ungewollten Absturz. Bis Thistletop sind es grob fünf Meilen, je nachdem, wie gut man durch den Wald kommt. Es war inzwischen etwa halb fünf. Bräche die Gruppe jetzt auf, käme sie erst nach Einbruch der Nacht an und müsste die Nacht im Wald verbringen. Durgan hielt wenig davon, erst zurück in die Stadt zu laufen und morgen wieder los. Bis zum Stadttor ist es etwa eine Dreiviertelstunde, das Wiesel lief eher im Zickzack als geradeaus. Mit „dann auf los“ endete die Session vor dem Break.
 
-## Offene Fäden
-
-- Wer ist die „Langhaxe“, die die Goblins in die Stadt geführt hat und dann zum Friedhof ging? Und wer ist die zweite Person, die den Stämmen Ruhm und Reichtum versprochen hat?
-- Wohin sind Vater Tobyns Gebeine verschwunden, wer hat die Krypta entweiht, und woher kamen die beiden Skelette?
-- Die schwarze Robe mit den entfernten Aufnähern: Zu wem gehört sie, und ist sie magisch? Lazaren trägt sie auf seinem Stab, ohne sie anzufassen.
-- Die Spur führt nach Norden, vermutlich Richtung Thistletop. Bricht die Gruppe noch heute Nachmittag auf?
-- Warum haben die Wachen am Nordtor ihren Posten verlassen? Hemlock befragt sie noch.
-- Verschiedene Goblinstämme haben zusammengearbeitet, was sehr untypisch ist.
-- Im Hagfish hat man angeblich etwas für die Gruppe vorbereitet.
-- Aldren Foxglove will sich in den nächsten Tagen erkenntlich zeigen.
-- **Lazaren** schreibt in den nächsten Tagen tagsüber Zauber aus Ilsoaris Zauberbuch ab. Ilsoari bietet auch Schriftrollen an.
-- **Cordaina** beginnt morgen um 8 Uhr ihre Lehre bei den Kesks (ohne Rüstung) und darf Glasscherben und Draht zum Basteln mitnehmen.
-- **Citral** hat dem Theaterdirektor ein, zwei Lieder über die Heldengruppe zugesagt.
-- **Durgan** kann bei Volioker Briskalberd arbeiten und hat dort eine Esse.
-- Die Gruppe hat 20 % Rabatt beim Waffen- und Rüstungshändler (noch nicht eingelöst). Die Stadt will die Kosten ihres Aufenthalts übernehmen.
-- Loot noch zu verteilen: der Kurzbogen des Goblin-Bosses mit zehn Pfeilen.
+## Organisatorisches
 
 **Regelhinweise aus der Session:** Ein Böller vom Feuerwerkswagen, auf eine Person geworfen, macht 1W2+1 Feuerschaden. Das Ziel muss einen Konstitutionsrettungswurf schaffen, sonst ist es bis zum Beginn deiner nächsten Runde taub. Der Spielleiter legt die Böller in D&D Beyond an. Schriftrollen kann man wirken, wenn der Zauber auf der eigenen Klassen-Zauberliste steht, vorbereitet sein muss er nicht. Ein über *Magic Initiate* gewählter Zauber zählt dafür als auf der eigenen Liste, das gilt aber nur für genau diesen Zauber.

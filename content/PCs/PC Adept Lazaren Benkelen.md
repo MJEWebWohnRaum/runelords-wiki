@@ -50,20 +50,20 @@ Burning Hands
 Chromatic Orb
 ~~Color Spray~~ 1
 ~~Comprehend Languages~~
-~~Fog Cloud~~1
+~~Fog Cloud~~ 1
 ~~Find Familiar~~
 ~~False Life~~
 ~~Illusory Script~~
 Floating Disk
 #### 2nd Level
-~~Alter Self 2
-~~Arcane Lock 2
-~~Blindness / Deafness 2
-~~Blur 2
+~~Alter Self~~ 2
+~~Arcane Lock~~ 2
+~~Blindness / Deafness~~ 2
+~~Blur~~ 2
 Cloud of Daggers
-~~Misty Step 2
+~~Misty Step~~ 2
 Flaming Sphere
-~~Rope Trick 2
+~~Rope Trick~~ 2
 ### Zauberbuch der 2. Hexe von Thiletop
 Comprehend Language
 Floating Disk

@@ -99,19 +99,7 @@ In einer Bibliothek recherchierte Lazaren noch zum Barghest (Investigation 26): 
 
 Cordaina fiel noch ein, dass sie bei [[NPC Marek Kesk|den Kesks]] am nächsten Morgen ihre Lehre antreten wollte und stattdessen die Stadt verlassen hat. Pennae Kesk dürfte sich ihren Teil denken. Cordaina will das nachholen.
 
-## Offene Fäden
-
-- [ ] Laut Tsutos Tagebuch führt ein Schmugglertunnel unter die Glasbrennerei seines Vaters in Sandpoint. Er wollte ihn für den Angriff auf die Stadt nutzen. Ist der Tunnel noch offen?
-- [ ] Tsuto wollte für den Angriff die Hilfe eines Quasits holen, der Kreaturen „von unten“ durch den Tunnel schicken kann. Was lauert dort unten?
-- [ ] Hemlock bittet die Gruppe, dem Quasit nachzugehen, und will bei Bürgermeisterin Deverin eine Belohnung erwirken.
-- [ ] Ameiko erbt Besitz und Pflichten ihres Vaters, einschließlich seines Sitzes im Stadtrat.
-- [ ] Tsuto sitzt in der Garnison und droht mit dem Zorn seiner Geliebten. Weiß er, dass Nualia tot ist?
-- [ ] Der Söldner Orik ist auf freiem Fuß.
-- [ ] [[NPC Malfeshnekor|Malfeshnekor]]/Barghest: Bann per hohem Feuerkreis möglich, aber gefährlich. Cordainas Plan, Lazaren unwahrnehmbar in den Beschwörungsraum zu bringen, hat beim ersten Test mit Quen nicht funktioniert. Hemlock weiß nichts vom Barghest und vom Runelord.
-- [ ] Die *Robe of Bones* ist leer. Wer kann neue Aufnäher herstellen?
-- [ ] **Cordaina** muss die versäumte Lehre bei den Kesks klären.
-- [ ] **Lazaren** braucht 300 gp, um Zauber abzuschreiben. **Durgan** will in der Downtime für Cordaina eine *+1-Waffe* herstellen (Regelfrage offen, siehe unten).
-- [ ] Nach Quasit und Malfeshnekor (Rest von Teil 1) folgen zwei Wochen Crafting-Downtime. Was will jede Figur in der Zeit tun?
+## Organisatorisches
 
 **Regelhinweise aus der Session.** Gold und Beute werden künftig im Party Inventory von D&D Beyond geführt, nicht mehr parallel in Discord. Durgan kann über das Feat *Ritual Caster* Rituale abschreiben, etwa Lazarens Zelt, die dann aber nur in der Grundform gewirkt werden. Nach den Crafting-Regeln kann Durgan vorerst nur eingeschränkt magische Waffen herstellen, sein Class Feature *Replicate Magic Item* erlaubt auf seiner Stufe eine *+1-Waffe*, seine beiden Pläne sind aber für Rüstung und Armbrust belegt. Citral hat Zauber getauscht, unter anderem *Lesser Restoration* statt *Longstrider*, und *Message* gelernt.
 
